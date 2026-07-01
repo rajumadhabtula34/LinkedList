@@ -84,6 +84,13 @@ public class LinkedList<K> {
 		       }
 		       return null;
  	   }
+	   public void afterAdd(INode<K> third, INode<K> fourth) {
+		   
+		   INode <K>temp=third.getNext();
+		   third.setNext(fourth);
+		   fourth.setNext(temp);
+		   
+	   }
        
        
 	
