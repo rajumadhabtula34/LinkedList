@@ -16,7 +16,7 @@ public class LinkedListMain {
         list.printList();
         System.out.println();
         System.out.println("deleted node :");
-        System.out.print(list.pop());
+        System.out.print(list.poplast());
         System.out.println("after pop");
         list.printList();
     }

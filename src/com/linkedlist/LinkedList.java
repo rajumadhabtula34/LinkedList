@@ -48,9 +48,29 @@ public class LinkedList<K> {
 		
 	   }
 	   INode<K> pop() {
-		   INode temp=head;
+		   INode<K> temp=head;
 		   head=head.getNext();
 		   return temp;
+	   }
+	   INode<K> poplast(){
+		      if(head==null) {
+		    	     return head;
+		      }
+		      if(head==tail) {
+		    	    INode <K> temp=head;
+		    	    head=null;
+		    	    tail=null;
+		    	    return temp;
+		      }
+		      INode <K> temp=head;
+		      while(temp.getNext()!=tail) {
+		    	     temp=temp.getNext();
+		      }
+		      INode<K> newnode=tail;
+		      temp.setNext(null);
+		      return newnode;
+		      
+		      
 	   }
        
        
