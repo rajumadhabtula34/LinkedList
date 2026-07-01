@@ -47,6 +47,11 @@ public class LinkedList<K> {
 		   newnode.setNext(temp);
 		
 	   }
+	   INode<K> pop() {
+		   INode temp=head;
+		   head=head.getNext();
+		   return temp;
+	   }
        
        
 	
