@@ -4,5 +4,5 @@ public interface INode<K> {
     K getKey();   
 	void setKey(K key);
 	INode<K> getNext();
-	void setNext(INode K);
+	void setNext(INode<K> K);
 }

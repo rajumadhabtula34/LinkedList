@@ -8,8 +8,10 @@ public class LinkedListMain {
         MyNode<Integer> second = new MyNode<>(30);
         MyNode<Integer> third = new MyNode<>(70);
 
-        System.out.println(first);
-        System.out.println(second);
-        System.out.println(third);
+        LinkedList<Integer>list=new LinkedList<>();
+        list.add(first);
+        list.add(second);
+        list.add(third);
+        list.printList();
     }
 }

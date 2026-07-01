@@ -29,7 +29,7 @@ public class MyNode<K> implements INode<K>{
 	}
 
 	@Override
-	public void setNext(INode K) {
+	public void setNext(INode<K> next) {
 		// TODO Auto-generated method stub
 		this.next=next;
 		
