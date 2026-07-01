@@ -72,6 +72,18 @@ public class LinkedList<K> {
 		      
 		      
 	   }
+	   INode<K> searchNode(INode<K> node){
+		       INode<K> temp=head;
+		       while(temp!=null) {
+		       if(temp.getKey().equals(node.getKey())) {
+		    	      return temp;
+		       }
+		       else {
+		       temp=temp.getNext();
+		       }
+		       }
+		       return null;
+ 	   }
        
        
 	

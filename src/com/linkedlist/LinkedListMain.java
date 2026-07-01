@@ -12,12 +12,8 @@ public class LinkedListMain {
         list.append(first);
         list.append(second);
         list.append(third);
-        System.out.println("before pop:");
-        list.printList();
-        System.out.println();
-        System.out.println("deleted node :");
-        System.out.print(list.poplast());
-        System.out.println("after pop");
-        list.printList();
+      System.out.println(list.searchNode(new MyNode<Integer>(90)));
+        
+        
     }
 }
