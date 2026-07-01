@@ -26,6 +26,7 @@ public class LinkedList<K> {
     	      }
        }
        
+       
        void printList() {
     	   INode<K> temp=head;
     	   while(temp!=null) {
@@ -38,6 +39,14 @@ public class LinkedList<K> {
     	   }
     	   
        }
+	   public void insert(INode<K> first,INode<K> newnode) {
+		   
+		// TODO Auto-generated method stub
+		   INode<K> temp=first.getNext();
+		   first.setNext(newnode);
+		   newnode.setNext(temp);
+		
+	   }
        
        
 	
