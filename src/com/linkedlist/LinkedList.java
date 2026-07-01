@@ -12,6 +12,17 @@ public class LinkedList<K> {
     	      else {
     	    	     newnode.setNext(head);
     	    	     head=newnode;
+    	 
+    	      }
+       }
+       void append(INode<K> newnode) {
+    	      if(head==null) {
+    	    	     head=newnode;
+    	    	     tail=newnode;
+    	      }
+    	      else {
+    	    	       tail.setNext(newnode);
+    	    	       tail=newnode;
     	      }
        }
        

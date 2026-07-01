@@ -1,64 +1,42 @@
-# LinkedList Data Structure in Java
+# UC3 – Append Nodes to Linked List
 
 ## Overview
 
-This project implements a custom **Singly Linked List** in Java as part of the BridgeLabz training program. It demonstrates the fundamental operations of a linked list using object-oriented programming principles, generics, interfaces, and custom node implementation.
+This use case demonstrates how to append nodes to the end of a custom singly linked list. Unlike UC2, where nodes are added at the beginning of the list, UC3 appends each new node at the tail of the linked list.
+
+## Objective
+
+* Create a node with data **56**
+* Append node **30** after **56**
+* Append node **70** after **30**
+* Produce the final linked list:
+
+```text
+56 -> 30 -> 70
+```
 
 ## Features
 
-* Create custom nodes using Generics
-* Add nodes at the beginning of the list
-* Append nodes at the end of the list
-* Insert a node between existing nodes
-* Delete the first node
-* Delete the last node
-* Search for a node by value
-* Insert a node after a specific node
-* Delete a specific node
-* Find the size of the linked list
-* Maintain an ordered (sorted) linked list
+* Append a node at the end of the linked list.
+* Maintain both **head** and **tail** references.
+* Traverse and display the linked list.
 
-## Technologies Used
+## Methods Implemented
 
-* Java
-* Eclipse IDE
-* Git & GitHub
-* Object-Oriented Programming (OOP)
-* Generics
-* Interfaces
+* `append(INode newNode)` – Adds a node at the end of the linked list.
+* `printList()` – Displays the linked list from head to tail.
 
-## Project Structure
+## Expected Output
 
+```text
+56 -> 30 -> 70
 ```
-src/
-└── com/
-    └── linkedlist/
-        ├── INode.java
-        ├── MyNode.java
-        ├── LinkedList.java
-        ├── SortedLinkedList.java
-        └── Main.java
-```
-
-## Use Cases Implemented
-
-* UC1 – Create Nodes
-* UC2 – Add Nodes
-* UC3 – Append Nodes
-* UC4 – Insert Between Nodes
-* UC5 – Delete First Node
-* UC6 – Delete Last Node
-* UC7 – Search a Node
-* UC8 – Insert After a Node
-* UC9 – Delete a Specific Node and Find Size
-* UC10 – Ordered Linked List
 
 ## Learning Outcomes
 
-* Understand the internal working of a Singly Linked List
-* Implement linked list operations without using Java Collections
-* Apply interfaces and generics in Java
-* Improve problem-solving and data structure implementation skills
+* Understand tail insertion in a singly linked list.
+* Learn how the `tail` reference helps perform efficient append operations.
+* Differentiate between adding a node at the beginning (`add()`) and appending a node at the end (`append()`).
 
 ## Author
 

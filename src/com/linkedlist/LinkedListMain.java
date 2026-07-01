@@ -9,9 +9,9 @@ public class LinkedListMain {
         MyNode<Integer> third = new MyNode<>(70);
 
         LinkedList<Integer>list=new LinkedList<>();
-        list.add(first);
-        list.add(second);
-        list.add(third);
+        list.append(first);
+        list.append(second);
+        list.append(third);
         list.printList();
     }
 }
