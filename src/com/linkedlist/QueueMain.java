@@ -7,7 +7,13 @@ public class QueueMain {
 		    queue.enqueue(new MyNode<Integer>(60));
 		    queue.enqueue(new MyNode<Integer>(70));
 		    queue.enqueue(new MyNode<Integer>(80));
-		    queue.printqueue();
+		    
+		    while(!queue.isEmpty()) {
+		    	  System.out.println("pop : " + queue.dequeue().getKey());
+		    	  System.out.println("queue");
+		    	  queue.printqueue();
+		    	  System.out.println();
+		    }
 	}
 
 }

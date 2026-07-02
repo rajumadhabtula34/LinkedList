@@ -8,5 +8,13 @@ public class Queue <K>{
 	void printqueue() {
 	     list.printList();	
 	}
+	INode<K> dequeue(){
+		  return list.pop();
+	}
+	boolean isEmpty() {
+		   return list.head==null;
+	}
+	
+	
 
 }
