@@ -8,4 +8,15 @@ public class Stack <K> {
          void printStack() {
         	    list.printList();
          }
+         INode<K> peek() {
+        	    return list.head;
+         }
+         INode<K> pop() {
+        	    return list.pop();
+         }
+         boolean isEmpty() {
+        	  return list.head==null;
+        	 
+         }
 }
+

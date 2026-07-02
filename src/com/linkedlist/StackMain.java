@@ -10,6 +10,11 @@ public class StackMain {
 		stack.push(new MyNode<Integer>(50));
 		stack.printStack();
 		
+		while(!stack.isEmpty()) {
+			   System.out.println("peek : "+stack.peek());
+			   System.out.println("pop : "+stack.pop());
+		}
+		
 		
 
 	}
