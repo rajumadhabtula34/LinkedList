@@ -13,11 +13,14 @@ public class LinkedListMain {
         list.append(first);
         list.append(second);
         list.append(third);
-        list.printList();
-        System.out.println();
-        INode<Integer> found= list.searchNode(third);
-        list.afterAdd(found,fourth);
-        list.printList();
+        list.append(fourth);
+        INode<Integer> a=new MyNode<>(70);
+        INode<Integer> b=list.deleteNode(a);
+        System.out.println(b);
+        System.out.println("size of the list is :"+list.size());
+        
+        
+        
         
         
         

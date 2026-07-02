@@ -91,6 +91,39 @@ public class LinkedList<K> {
 		   fourth.setNext(temp);
 		   
 	   }
+	   public INode<K> deleteNode(INode<K> deletenode) {
+		      INode<K> temp=head;
+		      INode<K> prev=null;
+		      while(temp!=null) {
+		    	     if(temp.getKey().equals(deletenode.getKey())) {
+		    	    	    if(prev==null) {
+		    	    	    	   head=temp.getNext();
+		    	    	    }
+		    	    	    else {
+		    	    	    	   prev.setNext(temp.getNext());
+		    	    	    }
+		    	    	    if(temp==tail) {
+		    	    	    	  prev=tail;
+		    	    	    }
+		    	    	    return temp;
+		    	    	    
+		    	     }
+		    	     prev=temp;
+		    	     temp=temp.getNext();
+		    	    
+		      }
+		      return null;
+	   }
+	   
+	    public int size() {
+	    	      int size=0;
+	    	      INode<K> temp=head;
+	    	      while(temp!=null) {
+	    	    	     size++;
+	    	    	     temp=temp.getNext();
+	    	      }
+	    	      return size;
+	    }
        
        
 	
