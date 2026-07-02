@@ -9,15 +9,14 @@ public class LinkedListMain {
         MyNode<Integer> third = new MyNode<>(70);
         MyNode<Integer> fourth = new MyNode<>(60);
 
-        LinkedList<Integer>list=new LinkedList<>();
-        list.append(first);
-        list.append(second);
-        list.append(third);
-        list.append(fourth);
-        INode<Integer> a=new MyNode<>(70);
-        INode<Integer> b=list.deleteNode(a);
-        System.out.println(b);
-        System.out.println("size of the list is :"+list.size());
+        SortedLinkedList<Integer>list=new SortedLinkedList<Integer>();
+        list.add(first);
+        list.add(second);
+        list.add(third);
+        list.add(fourth);
+        
+        list.printlist();
+        
         
         
         
